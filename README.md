@@ -6,6 +6,8 @@
 |---|---|---|
 | [Struktogramme](#struktogramme) | Ablaufpläne der Programmteile | Nevio Suleman |
 | [Kurzprotokoll](#kurzprotokoll) | Erklärung und Dokumentation des Programms | Rafael Busse |
+| [Quellen](#quellen) | Verwendete Lern- und Informationsseiten | Rafael Busse |
+| [Verwendung von KI](#verwendung-von-ki) | Transparenz zur Nutzung von KI als Hilfsmittel | Rafael Busse |
 | Programmierung | Entwicklung des Bewertungsprogramms | Nevio Suleman und Rafael Busse |
 | GitHub | Repository und Projektverwaltung | Nevio Suleman |
 | Informationsbeschaffung | Informationen für das Projekt recherchieren | Rafael Busse |
@@ -281,6 +283,29 @@ Alternativen:
 | `lambda` | Kurzfunktion zum Festlegen des Sortierkriteriums |
 
 </details>
+
+## Quellen
+
+Die folgenden Seiten des Python-Tutorials von W3Schools behandeln Inhalte, die im Programm verwendet werden. Die Angaben sind im Kurzbeleg-Stil mit Herausgeber, Titel, URL und Abrufdatum formatiert.
+
+- W3Schools (o. J.): *Python Tutorial*. https://www.w3schools.com/python/default.asp (abgerufen am 02.12.2026).
+- W3Schools (o. J.): *Python User Input*. https://www.w3schools.com/python/python_user_input.asp (abgerufen am 18.11.2026).
+- W3Schools (o. J.): *Python Casting*. https://www.w3schools.com/python/python_casting.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python If ... Else*. https://www.w3schools.com/python/python_conditions.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python While Loops*. https://www.w3schools.com/python/python_while_loops.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python For Loops*. https://www.w3schools.com/python/python_for_loops.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python Functions*. https://www.w3schools.com/python/python_functions.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python Lists*. https://www.w3schools.com/python/python_lists.asp (abgerufen am 02.12.2026).
+- W3Schools (o. J.): *Python Dictionaries*. https://www.w3schools.com/python/python_dictionaries.asp (abgerufen am 03.12.2026).
+- W3Schools (o. J.): *Python Tuples*. https://www.w3schools.com/python/python_tuples.asp (abgerufen am 02.12.2026).
+- W3Schools (o. J.): *Python Lambda*. https://www.w3schools.com/python/python_lambda.asp (abgerufen am 02.12.2026).
+- W3Schools (o. J.): *Python List Sort*. https://www.w3schools.com/python/python_lists_sort.asp (abgerufen am 02.12.2026).
+
+## Verwendung von KI
+
+ChatGPT wurde als Hilfsmittel zum Erstellen und verständlichen Formulieren des Kurzprotokolls sowie der Programmerklärung in dieser README verwendet. Das Programm selbst wurde ohne KI entwickelt.
+
+Der verwendete Prompt kann [hier als Datei geöffnet werden](KI-PROMPT.md).
 
 ## Ersteller
 
