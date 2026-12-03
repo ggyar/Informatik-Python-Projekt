@@ -1,5 +1,5 @@
 # Konstanten
-KRITERIEN = ["CO2-Ausstoß", "Wasserverbrausch", "Flächenbedarf", "Transportweg"]
+KRITERIEN = ["CO2-Ausstoß", "Wasserverbrauch", "Flächenbedarf", "Transportweg"]
 ABZUG = 5 # Punktabzug, wenn ein Öl kein Nachhaltigkeitssiegel hat
 
 def frage_fett():
