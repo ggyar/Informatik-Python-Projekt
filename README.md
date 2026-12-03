@@ -28,6 +28,9 @@
 
 ---
 
+<details>
+<summary><strong>📘 Kurzprotokoll öffnen</strong></summary>
+
 # 📘 Kurzprotokoll
 
 **Ziel:** Das Programm vergleicht mehrere Speisefette oder -öle und empfiehlt das Produkt mit der höchsten Gesamtpunktzahl.
@@ -263,6 +266,8 @@ Alternativen:
 | `append()` | Fügt einen Wert am Ende einer Liste hinzu |
 | `return` | Gibt einen Wert aus einer Funktion zurück |
 | `lambda` | Kurzfunktion zum Festlegen des Sortierkriteriums |
+
+</details>
 
 ## Ersteller
 
