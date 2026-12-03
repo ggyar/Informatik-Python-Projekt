@@ -1,28 +1,13 @@
 # Schreibtischtest: Grenzwerte
 
-Das Programm wurde mit Eingaben an und außerhalb der erlaubten Grenzen `0` bis `10` ausgeführt.
+Die zulässigen Noten liegen zwischen **0 und 10**. Ungültige Werte werden abgewiesen und erneut abgefragt.
 
-## Testfälle
+| Testfall | Eingaben (CO₂, Wasser, Fläche, Transport; Siegel) | Ausgabe des Programms |
+|---|---|---|
+| Unterhalb des Minimums | `-0.1`, danach `0, 0, 0, 0`; `nein` | Bei `-0.1`: „Fehler: die Note muss zwischen 0 und 10 liegen.“ Nach gültiger Eingabe: **-5.0 Punkte** |
+| Untere Grenze | `0, 0, 0, 0`; `nein` | Alle Noten werden akzeptiert; **-5.0 Punkte** (Siegelabzug) |
+| Obere Grenze | `10, 10, 10, 10`; `nein` | Alle Noten werden akzeptiert; **35.0 Punkte** |
+| Oberhalb des Maximums | `10.1`, danach `10, 10, 10, 10`; `nein` | Bei `10.1`: „Fehler: die Note muss zwischen 0 und 10 liegen.“ Nach gültiger Eingabe: **35.0 Punkte** |
+| Höchstmögliche Bewertung | `10, 10, 10, 10`; `ja` | Alle Noten werden akzeptiert; **40.0 Punkte** und Empfehlung als Sieger |
 
-| Test | Eingaben für vier Kriterien | Siegel | Erwartetes Ergebnis | Ergebnis |
-|---|---|---|---|---|
-| Untere Grenze | `-0.1` wird abgewiesen, danach `0, 0, 0, 0` | Nein | Fehlermeldung; `0` wird akzeptiert; Punktzahl `-5` | Bestanden |
-| Obere Grenze | `10.1` wird abgewiesen, danach `10, 10, 10, 10` | Nein | Fehlermeldung; `10` wird akzeptiert; Punktzahl `35` | Bestanden |
-| Maximum mit Siegel | `10, 10, 10, 10` | Ja | Punktzahl `40`; Platz 1 | Bestanden |
-
-## Ablauf am Beispiel der unteren Grenze
-
-| Schritt | Eingabe oder Verarbeitung | Programmreaktion |
-|---:|---|---|
-| 1 | Name: `Grenze unten` | Name wird gespeichert |
-| 2 | CO₂-Note: `-0.1` | Wert liegt unter `0`; Fehlermeldung erscheint |
-| 3 | CO₂-Note erneut: `0` | Gültig und gespeichert |
-| 4 | Übrige Noten: `0, 0, 0` | Alle Werte werden gespeichert |
-| 5 | Siegel: `nein` | `5` Punkte Abzug |
-| 6 | Rechnung: `0 + 0 + 0 + 0 - 5` | Gesamtpunktzahl: `-5` |
-
-## Ergebnis des Testlaufs
-
-Beide ungültigen Werte (`-0.1` und `10.1`) lösten die vorgesehene Fehlermeldung aus. Die gültigen Grenzwerte `0` und `10` wurden akzeptiert. Die Siegelabzüge und die Sortierung waren ebenfalls korrekt: **40 Punkte**, **35 Punkte**, **-5 Punkte**.
-
-Die Tests wurden automatisiert über die Programmeingabe ausgeführt. Es handelt sich daher um einen ausgeführten Grenzwerttest mit protokolliertem Ablauf.
+Die Grenzwerte `0` und `10` sind gültig; nur Werte kleiner als `0` oder größer als `10` lösen die Fehlermeldung aus.
