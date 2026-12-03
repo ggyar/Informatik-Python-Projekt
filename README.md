@@ -1,5 +1,17 @@
 ﻿# Informatik-Python-Projekt
 
+## 📑 Inhaltsverzeichnis und Aufgabenverteilung
+
+| Abschnitt / Aufgabe | Inhalt | Zuständig |
+|---|---|---|
+| [Struktogramme](#struktogramme) | Ablaufpläne der Programmteile | Nevio Suleman |
+| [Kurzprotokoll](#kurzprotokoll) | Erklärung und Dokumentation des Programms | Rafael Busse |
+| Programmierung | Entwicklung des Bewertungsprogramms | Nevio Suleman und Rafael Busse |
+| GitHub | Repository und Projektverwaltung | Nevio Suleman |
+| Informationsbeschaffung | Informationen für das Projekt recherchieren | Rafael Busse |
+
+---
+
 ## Struktogramme
 
 ### Hauptprogramm
@@ -29,7 +41,8 @@
 ---
 
 <details>
-<summary><strong>📘 Kurzprotokoll öffnen</strong></summary>
+
+<summary id="kurzprotokoll"><strong>📘 Kurzprotokoll öffnen</strong></summary>
 
 # 📘 Kurzprotokoll
 
