@@ -6,6 +6,8 @@
 |---|---|---|
 | [Struktogramme](#struktogramme) | Ablaufpläne der Programmteile | Nevio Suleman |
 | [Kurzprotokoll](#kurzprotokoll) | Erklärung und Dokumentation des Programms | Rafael Busse |
+| [Grenzwert-Schreibtischtest](SCHREIBTISCHTEST.md) | Test mit Werten an und außerhalb der Grenzen | Nevio Suleman und Rafael Busse |
+| [Terminal-Animation](SCHREIBTISCHTEST_ANIMATION.html) | Animierte Simulation des Grenzwerttests | Nevio Suleman und Rafael Busse |
 | [Quellen](#quellen) | Verwendete Lern- und Informationsseiten | Rafael Busse |
 | [Verwendung von KI](#verwendung-von-ki) | Transparenz zur Nutzung von KI als Hilfsmittel | Rafael Busse |
 | Programmierung | Entwicklung des Bewertungsprogramms | Nevio Suleman und Rafael Busse |
@@ -300,10 +302,11 @@ Die folgenden Seiten des Python-Tutorials von W3Schools behandeln Inhalte, die i
 - W3Schools (o. J.): *Python Tuples*. https://www.w3schools.com/python/python_tuples.asp (abgerufen am 02.12.2026).
 - W3Schools (o. J.): *Python Lambda*. https://www.w3schools.com/python/python_lambda.asp (abgerufen am 02.12.2026).
 - W3Schools (o. J.): *Python List Sort*. https://www.w3schools.com/python/python_lists_sort.asp (abgerufen am 02.12.2026).
+- OpenAI (2026): *ChatGPT – KI-generiertes Schreibtischtest-Protokoll und animierte Terminal-Simulation*. Erstellt am 03.12.2026. Dateien: [SCHREIBTISCHTEST.md](SCHREIBTISCHTEST.md) und [SCHREIBTISCHTEST_ANIMATION.html](SCHREIBTISCHTEST_ANIMATION.html). Prompt siehe [KI-PROMPT.md](KI-PROMPT.md).
 
 ## Verwendung von KI
 
-ChatGPT wurde als Hilfsmittel zum Erstellen und verständlichen Formulieren des Kurzprotokolls sowie der Programmerklärung in dieser README verwendet. Das Programm selbst wurde ohne KI entwickelt.
+ChatGPT wurde als Hilfsmittel zum Erstellen und verständlichen Formulieren des Kurzprotokolls sowie der Programmerklärung in dieser README verwendet. Außerdem wurde KI für das Schreibtischtest-Protokoll und die animierte HTML-Simulation eingesetzt. Das Python-Programm selbst wurde ohne KI entwickelt.
 
 Der verwendete Prompt kann [hier als Datei geöffnet werden](KI-PROMPT.md).
 
