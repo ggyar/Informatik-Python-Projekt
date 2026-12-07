@@ -73,6 +73,16 @@ Nach Punktzahl sortieren
 Sieger und Alternativen ausgeben
 ```
 
+## Das EVA-Prinzip im Programm
+
+Das EVA-Prinzip steht für **Eingabe, Verarbeitung und Ausgabe**. Es zeigt sich im Programm an diesen Stellen:
+
+| Phase | Wo und was passiert? |
+|---|---|
+| **Eingabe** | In `frage_fett()` werden der Produktname, die vier Noten und die Antwort zur Siegel-Frage mit `input()` eingelesen. Im Hauptprogramm wird außerdem gefragt, ob ein weiteres Öl erfasst werden soll. |
+| **Verarbeitung** | Die Noten werden auf den erlaubten Bereich von 0 bis 10 geprüft und zusammen mit Name und Siegel im Dictionary gespeichert. `berechne_score()` addiert die Noten und zieht bei fehlendem Siegel 5 Punkte ab. Anschließend sortiert das Hauptprogramm die Produkte nach ihrer Punktzahl; `gib_empfehlung()` ermittelt zusätzlich das stärkste und schwächste Kriterium. |
+| **Ausgabe** | Fehlermeldungen weisen auf ungültige Noten hin. `gib_empfehlung()` gibt den Sieger, seine Punktzahl und Begründung sowie bis zu zwei Alternativen mit `print()` aus. |
+
 ## 1. Dateneingabe
 
 Die Funktion `frage_fett()` fragt zuerst den Namen des Produkts ab:
