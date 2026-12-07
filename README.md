@@ -19,27 +19,27 @@
 
 ### Hauptprogramm
 
-![Hauptprogramm](hauptprogramm_struktog.png)
+![Hauptprogramm](Struktogramme/hauptprogramm_struktog.png)
 
-[Struktogramm als JSON öffnen](hauptprogramm_struktog.json)
+[Struktogramm als JSON öffnen](Struktogramme/hauptprogramm_struktog.json)
 
 ### Frage nach dem Fett
 
-![Frage nach dem Fett](frage_fett_struktog.png)
+![Frage nach dem Fett](Struktogramme/frage_fett_struktog.png)
 
-[Struktogramm als JSON öffnen](frage_fett_struktog.json)
+[Struktogramm als JSON öffnen](Struktogramme/frage_fett_struktog.json)
 
 ### Berechnung der Bewertung
 
-![Berechnung der Bewertung](berechne_score_struktog.png)
+![Berechnung der Bewertung](Struktogramme/berechne_score_struktog.png)
 
-[Struktogramm als JSON öffnen](berechne_score_struktog.json)
+[Struktogramm als JSON öffnen](Struktogramme/berechne_score_struktog.json)
 
 ### Ausgabe der Empfehlung
 
-![Ausgabe der Empfehlung](gib_empfehlung_struktog.png)
+![Ausgabe der Empfehlung](Struktogramme/gib_empfehlung_struktog.png)
 
-[Struktogramm als JSON öffnen](gib_empfehlung_struktog.json)
+[Struktogramm als JSON öffnen](Struktogramme/gib_empfehlung_struktog.json)
 
 ---
 
