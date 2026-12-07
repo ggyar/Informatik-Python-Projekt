@@ -58,8 +58,6 @@ def gib_empfehlung(ergebnisse):
         fett, score = ergebnisse[i]
         print(f"  - {fett['name']} ({score} Punkte)")
 
- # ---------------- Hauptprogramm ----------------
- 
 # Phase 1: Daten abfragen (fußgesteuerte Schleife: läuft mindestens einmal)
 daten = []
 while True:
@@ -79,5 +77,3 @@ ergebnisse.sort(key=lambda paar: paar[1], reverse=True)  # beste zuerst
  
 # Phase 3: Ausgeben
 gib_empfehlung(ergebnisse)
- 
-        
