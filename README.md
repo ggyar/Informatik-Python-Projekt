@@ -47,6 +47,8 @@
 
 <summary id="kurzprotokoll"><strong>📘 Kurzprotokoll öffnen</strong></summary>
 
+[Kurzprotokoll als Word-Datei herunterladen](Kurzprotokoll.docx)
+
 # 📘 Kurzprotokoll
 
 **Ziel:** Das Programm vergleicht mehrere Speisefette oder -öle und empfiehlt das Produkt mit der höchsten Gesamtpunktzahl.
@@ -305,7 +307,7 @@ Die folgenden Seiten des Python-Tutorials von W3Schools behandeln Inhalte, die i
 
 ## Verwendung von KI
 
-ChatGPT wurde als Hilfsmittel zum Erstellen und verständlichen Formulieren des Kurzprotokolls sowie der Programmerklärung in dieser README verwendet. Außerdem half KI beim Formulieren der Grenzwerttabelle. Die eingetragenen Ausgaben wurden durch Ausführen des Python-Programms überprüft. Das Python-Programm selbst wurde ohne KI entwickelt.
+ChatGPT wurde als Hilfsmittel zum Erstellen und verständlichen Formulieren des Kurzprotokolls sowie der Programmerklärung in dieser README verwendet. Das Python-Programm selbst wurde ohne KI entwickelt.
 
 Der verwendete Prompt kann [hier als Datei geöffnet werden](KI-PROMPT.md).
 
