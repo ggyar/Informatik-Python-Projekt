@@ -5,7 +5,7 @@
 | Abschnitt / Aufgabe | Inhalt | Zuständig |
 |---|---|---|
 | [Struktogramme](#struktogramme) | Ablaufpläne der Programmteile | Nevio Suleman |
-| [Kurzprotokoll](#kurzprotokoll) | Erklärung und Dokumentation des Programms | Rafael Busse |
+| [Kurzprotokoll](#kurzprotokoll) | Erklärung und Dokumentation des Programms und das EVA Prinzip | Rafael Busse |
 | [Grenzwert-Schreibtischtest](SCHREIBTISCHTEST.md) | Eingaben an und außerhalb der zulässigen Grenzen samt Programmausgaben | Nevio Suleman und Rafael Busse |
 | [Quellen](#quellen) | Verwendete Lern- und Informationsseiten | Rafael Busse |
 | [Verwendung von KI](#verwendung-von-ki) | Transparenz zur Nutzung von KI als Hilfsmittel | Rafael Busse |
